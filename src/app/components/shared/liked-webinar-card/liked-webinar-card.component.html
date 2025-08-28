@@ -1,0 +1,59 @@
+<div class="card shadow-sm mb-3">
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-start p-2">
+        <div class="d-flex align-items-start mt-2 ms-2">
+            <img [src]="orgLogo" alt="{{ orgName }}" width="36" height="36" class="rounded-circle me-2" />
+            <div class="d-flex flex-column">
+                <strong>{{ orgName }}</strong>
+                <small class="text-muted">Sponsored by Roche</small>
+                <small class="text-muted">{{ followers }} followers • {{ postedAgo }}</small>
+            </div>
+        </div>
+        <div class="d-flex align-items-center" style="padding-top: 10px;">
+            <a href="#" class="text-primary fw-bold me-2">+ Follow</a>
+            <i class="bi bi-three-dots-vertical"></i>
+        </div>
+    </div>
+
+    <!-- Webinar Image -->
+    <img [src]="image" alt="{{ title }}" class="img-fluid w-100" />
+
+    <!-- Credits -->
+    <div class="card-body">
+        <div class="px-2 py-1 d-flex justify-content-between align-items-center">
+            <span class="badge credits-badge">
+                <span class="star-badge">
+                    <i class="bi bi-star-fill"></i>
+                </span>
+                <span class="credits-text">
+                    {{ credits }}
+                    <span *ngIf="expiring"> (Expiring in {{ expiring }})</span>
+                </span>
+            </span>
+        </div>
+
+        <!-- Title & Description -->
+        <div class="px-2 py-2">
+            <h6 class="fw-bold">{{ title }}</h6>
+        </div>
+
+        <!-- Highlights -->
+        <div class=" highlights rounded p-2 mb-3 small bg-light">
+            <strong class="strng">Key highlights</strong><br>
+            {{ highlights }}
+        </div>
+        <div class="d-flex justify-content-between align-items-center px-2 py-2 border-top text-muted small">
+            <span>{{ likes }} Likes •
+                {{ comments }} Comments</span>
+
+            <span>{{ views }} Views</span>
+        </div>
+    </div>
+
+    <div class="d-flex justify-content-around py-2 border-top">
+        <button class="btn btn-sm"><i class="bi bi-hand-thumbs-up"></i> Like</button>
+        <button class="btn btn-sm"><i class="bi bi-chat"></i> Comment</button>
+        <button class="btn btn-sm"><i class="bi bi-arrow-repeat"></i> Repost</button>
+        <button class="btn btn-sm"><i class="bi bi-share"></i> Share</button>
+    </div>
+</div>

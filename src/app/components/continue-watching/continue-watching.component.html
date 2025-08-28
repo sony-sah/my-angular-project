@@ -1,0 +1,18 @@
+<div class="d-flex justify-content-between align-items-center pos">
+  <h5 class="fw-bold mb-0">Continue watching</h5>
+  <button class="btn btn-dark btn-sm">View all</button>
+</div>
+
+<div class="row g-3">
+  <div class="col-md-4" *ngFor="let webinar of continueWatchingWebinars">
+    <app-webinar
+      [image]="webinar.image"
+      [duration]="webinar.duration"
+      [title]="webinar.title"
+      [subtitle]="webinar.subtitle"
+      [by]="webinar.by"
+      [timeLeft]="webinar.timeLeft"
+      [isWeb]="'continue'">
+    </app-webinar>
+  </div>
+</div>

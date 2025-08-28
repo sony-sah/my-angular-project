@@ -1,0 +1,37 @@
+.speaker-card {
+    background: linear-gradient(to bottom, #f1caca 0%, #fff 50%);
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    border-radius: 12px;
+    padding: 12px;
+    width: 224px;
+    min-height: 170px;
+    flex-shrink: 0;
+    transition: transform 0.2s;
+
+}
+
+/* .speaker-card:hover {
+    transform: translateY(-5px);
+} */
+
+.speaker-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.speaker-name {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.speaker-specialization {
+    font-size: 12px;
+    color: #6c757d;
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

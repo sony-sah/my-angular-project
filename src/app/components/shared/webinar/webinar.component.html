@@ -1,0 +1,40 @@
+<div class="card h-100 shadow-sm rounded-3">
+  <!-- <div class="position-relative"> -->
+  <div class="card-img-container">
+    <img [src]="image" class="webinar-img" alt="webinar" />
+  </div>  
+<!-- </div> -->
+  <div class="card-body">
+    <span *ngIf="isWeb !== 'continue'" class="badge credits-badge">
+      <span class="star-badge">
+        <i class="bi bi-star-fill"></i>
+      </span>
+      <span class="credits-text">
+        {{ credits }}
+        <span *ngIf="expiring"> (Expiring in {{ expiring }})</span>
+      </span>
+    </span>
+
+
+    <h6 class="card-title">{{ title }}</h6>
+    <p class="text-muted small mb-0 d-inline-flex align-items-center">
+      <img *ngIf="isWeb !== 'continue'" [src]="byImage" alt="Author" class="author-img me-2 img-fluid">
+      by {{ by }} <span *ngIf="isWeb == 'continue'">&nbsp;   • 10 Minutes left</span>
+    </p>
+    <div *ngIf="isWeb !== 'continue'" class=" highlights rounded p-2 mb-2 small bg-light">
+      <strong class="strng">Key highlights</strong><br>
+      {{ highlights }}
+    </div>
+    <button *ngIf="isWeb === 'live'" class="btn btn-dark w-100 watchNow">Watch now</button>
+    <div *ngIf="isWeb === 'upcoming'"
+      class="d-flex justify-content-between align-items-center p-2 bg-light rounded liveOn w-100">
+      <div>
+        <small class="text-muted">Goes live on</small><br>
+        <strong>{{ date | date: 'd MMM y, h:mm a' }}</strong>
+      </div>
+      <button class="btn btn-dark d-flex align-items-center">
+        <i class="bi bi-bell me-1"></i> Notify me
+      </button>
+    </div>
+  </div>
+</div>

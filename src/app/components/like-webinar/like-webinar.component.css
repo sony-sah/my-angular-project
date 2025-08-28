@@ -1,0 +1,41 @@
+.pos{
+    margin-top: 5%;
+    margin-bottom: 1%;
+}
+
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-footer button {
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+img.rounded-circle {
+  object-fit: cover;
+}
+
+a.text-primary {
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+i.bi-three-dots {
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+

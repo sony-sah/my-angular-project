@@ -1,0 +1,25 @@
+<div class="d-flex justify-content-between align-items-center pos">
+  <h5 class="fw-bold mb-0"> Top Speakers</h5>
+  <button class="btn btn-dark btn-sm">View all</button>
+</div>
+
+<div class="d-flex gap-3 overflow-auto">
+  <app-speaker
+    *ngFor="let speaker of speakers"
+    [name]="speaker.name"
+    [specialization]="speaker.specialization"
+    [image]="speaker.image"
+    [isLive]="speaker.isLive">
+  </app-speaker>
+</div>
+
+<div class="d-flex justify-content-between align-items-center pos">
+  <h5 class="fw-bold mb-0"> Browse by topic</h5>
+  <button class="btn btn-dark btn-sm">View all</button>
+</div>
+
+<div class="d-flex flex-wrap gap-2 p-3 rounded topic-container">
+  <span *ngFor="let topic of topics" class="badge rounded-pill topic-badge">
+    {{ topic.name }} ({{ topic.count }})
+  </span>
+</div>

@@ -1,0 +1,19 @@
+<div class="d-flex justify-content-between align-items-center pos">
+  <h5 class="fw-bold mb-0">Live webinars</h5>
+  <button class="btn btn-dark btn-sm">View all</button>
+</div>
+
+<div class="row g-3">
+  <div class="col-md-4" *ngFor="let w of webinars">
+    <app-webinar
+      [image]="w.image"
+      [title]="w.title"
+      [credits]="w.credits"
+      [by]="w.by"
+      [byImage]="w.byImage"
+      [highlights]="w.highlights"
+      [expiring]="w.expiring"
+      [isWeb]="w.isWeb"
+    ></app-webinar>
+  </div>
+</div>
